@@ -1,0 +1,27 @@
+# Deny AI search, AI training, and web archive crawlers.
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Googlebot-Image
+Disallow: /
+
+# Opt out of AI training for providers that support the shared preference.
+User-agent: __usage_ai-training
+Disallow: /
+
+# Let Google and Bing read the HTML noindex directive without crawling assets.
+User-agent: Googlebot
+User-agent: bingbot
+Disallow: /apple_badge/
+Disallow: /assets/
+Disallow: /images/
+
+# Deny all other crawlers by default.
+User-agent: *
+Disallow: /
