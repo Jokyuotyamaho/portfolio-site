@@ -1,0 +1,126 @@
+.portfolio {
+  color: #202420;
+  line-height: 1.7;
+  letter-spacing: 0.035em;
+}
+
+.portfolio :where(button, a):focus-visible {
+  outline: 2px solid #26583a;
+  outline-offset: 4px;
+}
+
+.portfolio__content {
+  padding-block: clamp(48px, 4.6vw, 72px) clamp(84px, 10vw, 145px);
+  background: linear-gradient(90deg, #d5fddc 0%, #fdfdfd 36%, #fdfdfd 65%, #faf0d8 100%);
+}
+
+.portfolio__section {
+  scroll-margin-block-start: 24px;
+}
+
+.portfolio__section + .portfolio__section {
+  margin-block-start: clamp(68px, 7.6vw, 116px);
+}
+
+.portfolio__intro,
+.portfolio__profile {
+  margin: clamp(24px, 3.2vw, 48px) auto 0;
+  padding-inline: 20px;
+  text-align: center;
+}
+
+.portfolio__profile-paragraph {
+  margin: 0;
+}
+
+.portfolio__profile-paragraph + .portfolio__profile-paragraph {
+  margin-block-start: 1.35em;
+}
+
+.portfolio__game-list {
+  display: grid;
+  gap: clamp(54px, 6.1vw, 92px);
+  width: min(81%, 1200px);
+  margin: clamp(38px, 4vw, 58px) auto 0;
+}
+
+.portfolio__skills {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 6vw, 92px);
+  width: min(84%, 820px);
+  margin: clamp(36px, 5vw, 72px) auto 0;
+}
+
+.portfolio__skill-heading,
+.portfolio__gallery-heading {
+  margin: 0;
+  color: #363936;
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-align: center;
+}
+
+.portfolio__skill-list {
+  padding-inline-start: 1.25rem;
+  margin: clamp(16px, 3vw, 42px) 0 0;
+}
+
+.portfolio__gallery-heading {
+  margin-block-start: clamp(34px, 3.8vw, 56px);
+}
+
+.portfolio__gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+  gap: 24px;
+  width: min(90%, 1280px);
+  margin: clamp(28px, 3.4vw, 50px) auto 0;
+}
+
+.portfolio__gallery-item {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  justify-items: center;
+  gap: 16px;
+  width: min(100%, 264px);
+  padding: 18px;
+  margin: 0;
+  border: 1px solid #839486;
+  border-radius: 16px;
+  background: #ffffff35;
+  text-align: center;
+}
+
+.portfolio__gallery-image {
+  width: 100%;
+  aspect-ratio: 1 / 1.15;
+  object-fit: contain;
+  padding: 12px 14%;
+}
+
+.portfolio__gallery-caption {
+  font-size: 0.875rem;
+}
+
+@media (max-width: 760px) {
+  .portfolio__game-list {
+    width: min(90%, 560px);
+  }
+
+  .portfolio__skills {
+    gap: 32px;
+  }
+}
+
+@media (max-width: 530px) {
+  .portfolio__skills {
+    grid-template-columns: minmax(0, 1fr);
+    width: min(86%, 370px);
+  }
+
+  .portfolio__skill-heading {
+    text-align: start;
+  }
+}

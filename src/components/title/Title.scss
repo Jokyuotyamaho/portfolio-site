@@ -1,0 +1,19 @@
+.hero {
+  display: grid;
+  place-items: center;
+  min-height: clamp(160px, 15.2vw, 235px);
+  padding: 24px 18px;
+  background: linear-gradient(90deg, #75b298, #f7ff73);
+  text-align: center;
+}
+
+.hero__title {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(1.35rem, 2.65vw, 2.75rem);
+  font-weight: 500;
+  letter-spacing: 0.10em;
+  line-height: 1.5;
+  text-wrap: balance;
+  text-shadow: 0 1px 3px #31534991;
+}

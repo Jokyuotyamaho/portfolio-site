@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+
+doc/
+sample_image/
+src/stories/
+*storybook.log
+storybook-static

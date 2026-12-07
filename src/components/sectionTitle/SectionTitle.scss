@@ -1,0 +1,20 @@
+.section-title {
+  position: relative;
+  padding: 0 16px 9px;
+  margin: 0;
+  color: #363936;
+  font-size: clamp(1.125rem, 1.45vw, 1.4rem);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.section-title::after {
+  position: absolute;
+  inset: auto 0 0 max(20px, calc(50% - 112px));
+  height: 5px;
+  background: #b8e58d;
+  border-radius: 5px 0 0 5px;
+  content: "";
+}
